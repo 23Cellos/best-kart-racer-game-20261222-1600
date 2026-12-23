@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Pumpkin Hollow GP — Moonlit Manor Kart Racing</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #17142b; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  #touch { display: none; position: fixed; inset: auto 0 0 0; z-index: 5;
+           justify-content: space-between; align-items: flex-end;
+           padding: 0 10px calc(10px + env(safe-area-inset-bottom)); pointer-events: none; }
+  #touch .cluster { display: flex; gap: 10px; align-items: flex-end; pointer-events: none; }
+  #touch button { pointer-events: auto; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent;
+                  width: 64px; height: 64px; border-radius: 50%; border: 2px solid rgba(255,179,92,.8);
+                  background: rgba(16,14,32,.62); color: #fff6e8; font: 800 15px system-ui, sans-serif; }
+  #touch button.active { background: rgba(255,140,26,.85); color: #2a1503; }
+  #touch .gas { width: 78px; height: 78px; }
+  @media (pointer: coarse) { #touch { display: flex; } }
+  body.touch #touch { display: flex; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Pumpkin Hollow GP: drive your kart around the haunted manor circuit. Steer with A and D or arrow keys, accelerate with W, brake with S, drift with Space, use an item with E."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<div id="touch" aria-hidden="true">
+  <div class="cluster">
+    <button id="touch-left" type="button">&#9664;</button>
+    <button id="touch-right" type="button">&#9654;</button>
+  </div>
+  <div class="cluster">
+    <button id="touch-drift" type="button">DRIFT</button>
+    <button id="touch-item" type="button">ITEM</button>
+    <button id="touch-brake" type="button">BRAKE</button>
+    <button id="touch-gas" class="gas" type="button">GAS</button>
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
