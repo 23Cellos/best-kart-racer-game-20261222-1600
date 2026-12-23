@@ -1,3 +1,9 @@
+![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)
+![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/23Cellos/best-kart-racer-game-20261222-1600/rank.svg)
+![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/23Cellos/best-kart-racer-game-20261222-1600/reward.svg)
+
+[View this bounty on make.fun](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+
 # Pumpkin Hollow GP — Moonlit Manor Kart Racing
 
 An original arcade kart racer for the make.fun competition
